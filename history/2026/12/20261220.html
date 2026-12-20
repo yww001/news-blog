@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>全球20条热点新闻 - 2026年12月20日 | 环球新闻</title>
+    <meta name="description" content="2026年12月20日全球20条热点新闻，涵盖科技、政治、军事、经济等领域的最新动态">
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        :root {
+            --bg-image: url('../../../images/website-background-8k.png');
+            --bg-gradient: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            --container-bg: white; --text-color: #333;
+            --card-bg: linear-gradient(145deg, #f6f8fa 0%, #ffffff 100%);
+            --tag-bg: #e8f4f8; --tag-color: #1976d2;
+            --warning-bg: #fff3cd; --warning-border: #ffc107; --warning-color: #856404;
+            --footer-bg: #f8f9fa; --footer-color: #6c757d;
+            --nav-bg: white; --nav-text: #333; --search-bg: #f8f9fa; --border-color: rgba(0,0,0,0.1);
+        }
+        .dark-mode {
+            --bg-gradient: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+            --container-bg: #1a1a2e; --text-color: #e0e0e0;
+            --card-bg: linear-gradient(145deg, #252540 0%, #1f1f38 100%);
+            --tag-bg: #1a3a5c; --tag-color: #64b5f6;
+            --warning-bg: #4a4732; --warning-border: #7c6d00; --warning-color: #d4c656;
+            --footer-bg: #16213e; --footer-color: #a0a0a0;
+            --nav-bg: #1f1f38; --nav-text: #e0e0e0; --search-bg: #252540; --border-color: rgba(255,255,255,0.1);
+        }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.8; background: var(--bg-image) no-repeat center center fixed; background-size: cover; min-height: 100vh; padding: 20px; color: var(--text-color); }
+        .container { max-width: 1200px; margin: 0 auto; background: rgba(255,255,255,0.85); border-radius: 16px; box-shadow: 0 20px 60px rgba(0,0,0,0.3); overflow: hidden; }
+        .navbar { background: var(--nav-bg); padding: 20px 30px; display: flex; justify-content: space-between; align-items: center; border-bottom: 2px solid var(--border-color); position: sticky; top: 0; z-index: 100; }
+        .navbar-brand { font-size: 1.5em; font-weight: bold; color: var(--nav-text); text-decoration: none; }
+        .nav-links { display: flex; gap: 20px; list-style: none; }
+        .nav-links a { color: var(--nav-text); text-decoration: none; font-weight: 500; }
+        .nav-links a:hover { color: #667eea; }
+        .theme-toggle { background: none; border: 2px solid var(--border-color); color: var(--nav-text); padding: 8px 16px; border-radius: 20px; cursor: pointer; }
+        .theme-toggle:hover { background: var(--tag-bg); color: #667eea; }
+        .search-container { padding: 20px 30px; background: var(--nav-bg); border-bottom: 1px solid var(--border-color); }
+        .search-box { width: 100%; padding: 12px 20px; border: 2px solid var(--border-color); border-radius: 25px; font-size: 1em; background: var(--search-bg); color: var(--text-color); }
+        .search-box:focus { outline: none; border-color: #667eea; box-shadow: 0 0 0 3px rgba(102,126,234,0.1); }
+        header { background: var(--bg-gradient); color: white; padding: 50px 30px; text-align: center; position: relative; overflow: hidden; }
+        @keyframes pulse { 0%,100%{transform:translate(-30%,-30%) scale(1);} 50%{transform:translate(-30%,-30%) scale(1.1);} }
+        header::before { content:''; position:absolute; top:-50%; left:-50%; width:200%; height:200%; background:radial-gradient(circle,rgba(255,255,255,0.1) 0%,transparent 70%); animation:pulse 3s ease-in-out infinite; }
+        .cover-section { position:relative; width:100%; height:400px; margin-bottom:30px; border-radius:12px; overflow:hidden; box-shadow:0 8px 16px rgba(0,0,0,0.2); }
+        .cover-image { width:100%; height:100%; object-fit:cover; }
+        .cover-overlay { position:absolute; bottom:0; left:0; right:0; background:linear-gradient(to top,rgba(0,0,0,0.8),transparent); padding:40px 30px; color:white; }
+        .cover-title { font-size:3em; margin-bottom:10px; text-shadow:2px 2px 4px rgba(0,0,0,0.5); }
+        .cover-subtitle { font-size:1.3em; opacity:0.9; }
+        @media(max-width:768px){.cover-section{height:300px;}.cover-title{font-size:2em;}.nav-links{display:none;}.news-grid{grid-template-columns:1fr;}}
+        .content { padding: 40px 30px; }
+        .news-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(500px, 1fr)); gap: 30px; margin-top: 40px; }
+        @media (max-width: 768px) { .news-grid { grid-template-columns: 1fr; } h1 { font-size: 1.8em; } }
+        .news-card { background: var(--card-bg); border-radius: 12px; overflow: hidden; box-shadow: 0 4px 6px rgba(0,0,0,0.05); transition: transform 0.3s, box-shadow 0.3s; border: 1px solid var(--border-color); }
+        .news-card:hover { transform: translateY(-5px); box-shadow: 0 12px 24px rgba(0,0,0,0.15); }
+        .news-card.hidden { display: none; }
+        .news-image { width: 100%; height: 280px; object-fit: cover; display: block; cursor: pointer; transition: transform 0.3s; }
+        .news-card:hover .news-image { transform: scale(1.05); }
+        .news-content { padding: 20px; }
+        .news-number { display: inline-block; background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); color: white; padding: 5px 15px; border-radius: 20px; font-size: 0.9em; font-weight: bold; margin-bottom: 12px; }
+        .news-title { font-size: 1.4em; font-weight: bold; margin-bottom: 12px; color: var(--text-color); line-height: 1.4; }
+        .news-summary { color: var(--text-color); opacity: 0.8; line-height: 1.7; font-size: 1em; }
+        .tag { display: inline-block; padding: 5px 12px; margin: 8px 4px 0 0; background: var(--tag-bg); color: var(--tag-color); border-radius: 12px; font-size: 0.85em; font-weight: 500; }
+        .warning { background: var(--warning-bg); border-left: 4px solid var(--warning-border); padding: 15px 20px; margin: 30px 0; border-radius: 4px; color: var(--warning-color); font-size: 0.95em; }
+        footer { background: var(--footer-bg); padding: 30px; text-align: center; color: var(--footer-color); font-size: 0.95em; border-top: 2px solid var(--border-color); }
+        footer a { color: #667eea; text-decoration: none; font-weight: 500; }
+        footer a:hover { text-decoration: underline; }
+        .footer-links { margin-top: 15px; }
+        .footer-links a { margin: 0 10px; color: var(--footer-color); }
+        .comments-section { padding: 40px 30px; background: var(--container-bg); border-top: 2px solid var(--border-color); }
+        .comments-title { font-size: 1.5em; font-weight: bold; margin-bottom: 20px; color: var(--text-color); }
+    </style>
+</head>
+<body>
+    <nav class="navbar">
+        <a href="../../../index.html" class="navbar-brand">📰 环球新闻</a>
+        <ul class="nav-links">
+            <li><a href="../../../index.html">首页</a></li>
+            <li><a href="../../../about.html">关于</a></li>
+            <li><a href="../../../contact.html">联系</a></li>
+            <li><a href="../../../history.html">历史</a></li>
+            <li><a href="../../../rss.xml">RSS</a></li>
+        </ul>
+        <button class="theme-toggle" onclick="toggleTheme()">🌓 切换主题</button>
+    </nav>
+    <div class="search-container">
+        <input type="text" class="search-box" id="searchInput" placeholder="🔍 搜索新闻标题或内容..." onkeyup="searchNews()">
+    </div>
+    <div class="container">
+        <div class="content">
+            <div class="cover-section">
+                <img src="../../../images/news-generated/cover.png" alt="环球新闻封面" class="cover-image">
+                <div class="cover-overlay">
+                    <h1 class="cover-title">🌍 环球新闻</h1>
+                    <p class="cover-subtitle">全球20条热点新闻 · 2026年12月20日</p>
+                </div>
+            </div>
+            <div class="warning">⚠️ <strong>注意：</strong> 新闻信息基于搜索结果整理，图片由 AI 生成，仅供参考。建议通过官方渠道获取最新准确信息。</div>
+            <div class="news-grid" id="newsGrid">
+<article class="news-card" data-tag="国际">
+    <img class="news-image" src="../../../images/news_20261220_01.png" alt="日本未来一周8级以上大地震概率提高，中领馆提醒" loading="lazy">
+    <div class="news-content">
+        <span class="news-number">01</span>
+        <h3 class="news-title">日本未来一周8级以上大地震概率提高，中领馆提醒</h3>
+        <p class="news-summary">日本有关机构上调了未来一周发生8级或8级以上大地震的概率评估，中国驻日使领馆发布提醒，呼吁在日公民关注官方预警信息、做好防灾准备。相关区域历史上地震多发，防范强震与海啸风险不容松懈。</p>
+        <div><span class="tag">国际</span></div>
+    </div>
+</article>
+<article class="news-card" data-tag="国际">
+    <img class="news-image" src="../../../images/news_20261220_02.png" alt="乌克兰前武装部队总司令辞去驻英大使职务，据报有意竞选总统" loading="lazy">
+    <div class="news-content">
+        <span class="news-number">02</span>
+        <h3 class="news-title">乌克兰前武装部队总司令辞去驻英大使职务，据报有意竞选总统</h3>
+        <p class="news-summary">据彭博报道，乌克兰前武装部队总司令、驻英国大使辞去大使职务，据悉有意竞选总统。这一动向令乌克兰政坛格局更趋复杂，战后重建与安全安排背景下，各方政治力量的动向持续受到外界关注。</p>
+        <div><span class="tag">国际</span></div>
+    </div>
+</article>
+<article class="news-card" data-tag="国际">
+    <img class="news-image" src="../../../images/news_20261220_03.png" alt="两艘油轮在霍尔木兹海峡触雷起火" loading="lazy">
+    <div class="news-content">
+        <span class="news-number">03</span>
+        <h3 class="news-title">两艘油轮在霍尔木兹海峡触雷起火</h3>
+        <p class="news-summary">伊朗革命卫队通报，两艘油轮在霍尔木兹海峡触雷后起火，暂无确切的人员伤亡与原油泄漏信息。霍尔木兹海峡是全球能源运输的咽喉要道，事件再度推高国际市场对航运安全与油价波动的担忧。</p>
+        <div><span class="tag">国际</span></div>
+    </div>
+</article>
+<article class="news-card" data-tag="国际">
+    <img class="news-image" src="../../../images/news_20261220_04.png" alt="塞尔维亚两家国有兵工厂接连发生爆炸" loading="lazy">
+    <div class="news-content">
+        <span class="news-number">04</span>
+        <h3 class="news-title">塞尔维亚两家国有兵工厂接连发生爆炸</h3>
+        <p class="news-summary">塞尔维亚两家国有兵工厂接连发生爆炸，引发外界对其军工设施安全管理的质疑。分析人士指出，事件时机敏感，牵动地区多国利益博弈，后续调查结论与责任认定仍有诸多悬念。</p>
+        <div><span class="tag">国际</span></div>
+    </div>
+</article>
+<article class="news-card" data-tag="国际">
+    <img class="news-image" src="../../../images/news_20261220_05.png" alt="美国保险高管遇害案宣判：被告获刑逾35年" loading="lazy">
+    <div class="news-content">
+        <span class="news-number">05</span>
+        <h3 class="news-title">美国保险高管遇害案宣判：被告获刑逾35年</h3>
+        <p class="news-summary">曾引发全美关注的保险业高管遇害案宣判，被告路易吉获刑逾35年，他在庭上表示“我陷入邪恶逻辑，别把我当英雄”。该案审理期间曾掀起舆论热议，宣判结果也为这场持续性社会争论暂时画上句号。</p>
+        <div><span class="tag">国际</span></div>
+    </div>
+</article>
+<article class="news-card" data-tag="国际">
+    <img class="news-image" src="../../../images/news_20261220_06.png" alt="特朗普称“美国不生产芯片”，多产自中国台湾" loading="lazy">
+    <div class="news-content">
+        <span class="news-number">06</span>
+        <h3 class="news-title">特朗普称“美国不生产芯片”，多产自中国台湾</h3>
+        <p class="news-summary">美国总统特朗普再度就半导体供应链发表言论，称美国本土不生产芯片，芯片“是中国造”，且多来自中国台湾。此番表态再度凸显美国对海外芯片制造的高度依赖，其产业回流政策成效受到质疑。</p>
+        <div><span class="tag">国际</span></div>
+    </div>
+</article>
+<article class="news-card" data-tag="财经">
+    <img class="news-image" src="../../../images/news_20261220_07.png" alt="中央经济工作会议精神持续解读：扩大内需成政策重心" loading="lazy">
+    <div class="news-content">
+        <span class="news-number">07</span>
+        <h3 class="news-title">中央经济工作会议精神持续解读：扩大内需成政策重心</h3>
+        <p class="news-summary">中央经济工作会议精神持续引发解读，权威评论强调把准经济工作正确政治方向，扩大内需成为政策重心。分析认为，明年宏观政策将更注重提振消费、练好内功，巩固经济回升向好的基础。</p>
+        <div><span class="tag">财经</span></div>
+    </div>
+</article>
+<article class="news-card" data-tag="财经">
+    <img class="news-image" src="../../../images/news_20261220_08.png" alt="商务部对美韩欧进口三元乙丙橡胶反倾销措施延长5年" loading="lazy">
+    <div class="news-content">
+        <span class="news-number">08</span>
+        <h3 class="news-title">商务部对美韩欧进口三元乙丙橡胶反倾销措施延长5年</h3>
+        <p class="news-summary">商务部宣布，对原产于美国、韩国和欧盟的进口三元乙丙橡胶所适用的反倾销措施延长五年。三元乙丙橡胶广泛用于汽车密封、建材防水等领域，此举旨在维护国内相关产业的公平竞争环境。</p>
+        <div><span class="tag">财经</span></div>
+    </div>
+</article>
+<article class="news-card" data-tag="财经">
+    <img class="news-image" src="../../../images/news_20261220_09.png" alt="二手存储价格普遍回落，服务器内存最高跌五成" loading="lazy">
+    <div class="news-content">
+        <span class="news-number">09</span>
+        <h3 class="news-title">二手存储价格普遍回落，服务器内存最高跌五成</h3>
+        <p class="news-summary">市场监测显示，二手存储产品价格普遍回落，其中服务器内存最高跌幅达五成。此前内存价格持续走高刺激囤货炒作，随着供给改善与投机盘退潮，存储市场逐步回归理性，下游采购成本压力有望缓解。</p>
+        <div><span class="tag">财经</span></div>
+    </div>
+</article>
+<article class="news-card" data-tag="财经">
+    <img class="news-image" src="../../../images/news_20261220_10.png" alt="伯克希尔三日买入约382万股达美航空" loading="lazy">
+    <div class="news-content">
+        <span class="news-number">10</span>
+        <h3 class="news-title">伯克希尔三日买入约382万股达美航空</h3>
+        <p class="news-summary">美国证券交易委员会文件显示，伯克希尔·哈撒韦于12月16日至18日买入约382万股达美航空股票，买入价在每股79.4至81.97美元之间。巴菲特旗下公司出手航空股，引发市场对出行需求的关注与猜测。</p>
+        <div><span class="tag">财经</span></div>
+    </div>
+</article>
+<article class="news-card" data-tag="财经">
+    <img class="news-image" src="../../../images/news_20261220_11.png" alt="布依格财团签署217亿美元协议收购法国运营商SFR" loading="lazy">
+    <div class="news-content">
+        <span class="news-number">11</span>
+        <h3 class="news-title">布依格财团签署217亿美元协议收购法国运营商SFR</h3>
+        <p class="news-summary">由布依格集团牵头的财团签署具有约束力的协议，将以约217亿美元收购Altice France旗下的电信运营商SFR。若交易最终完成，法国电信市场格局将迎来重大重组，交易仍需接受监管审批。</p>
+        <div><span class="tag">财经</span></div>
+    </div>
+</article>
+<article class="news-card" data-tag="财经">
+    <img class="news-image" src="../../../images/news_20261220_12.png" alt="2026年贺岁档总票房突破13亿元" loading="lazy">
+    <div class="news-content">
+        <span class="news-number">12</span>
+        <h3 class="news-title">2026年贺岁档总票房突破13亿元</h3>
+        <p class="news-summary">2026年贺岁档全国总票房已突破13亿元。多部新片集中上映带动观影热度回升，院线行业迎来年末旺季；后续档期票房走势，仍将取决于头部影片的口碑发酵与排片竞争情况。</p>
+        <div><span class="tag">财经</span></div>
+    </div>
+</article>
+<article class="news-card" data-tag="科技">
+    <img class="news-image" src="../../../images/news_20261220_13.png" alt="世界人工智能合作组织在上海投入实体化运行" loading="lazy">
+    <div class="news-content">
+        <span class="news-number">13</span>
+        <h3 class="news-title">世界人工智能合作组织在上海投入实体化运行</h3>
+        <p class="news-summary">世界人工智能合作组织理事会全体会议在上海召开，该组织正式投入实体化运行。王毅发布中方支持组织发展的务实举措，强调要让安全可控成为人工智能发展的“压舱石”，促进技术和服务的可及性。</p>
+        <div><span class="tag">科技</span></div>
+    </div>
+</article>
+<article class="news-card" data-tag="科技">
+    <img class="news-image" src="../../../images/news_20261220_14.png" alt="中国建成世界最大规模强流质子超导直线加速器" loading="lazy">
+    <div class="news-content">
+        <span class="news-number">14</span>
+        <h3 class="news-title">中国建成世界最大规模强流质子超导直线加速器</h3>
+        <p class="news-summary">中国建成世界最大规模强流质子超导直线加速器，标志着我国在粒子加速器关键核心技术上取得重要突破。该装置可为中子源、同位素制备等前沿应用提供支撑，成果有望服务基础研究与产业需求。</p>
+        <div><span class="tag">科技</span></div>
+    </div>
+</article>
+<article class="news-card" data-tag="科技">
+    <img class="news-image" src="../../../images/news_20261220_15.png" alt="SpaceX确认亚马逊LF-04任务所有卫星成功部署" loading="lazy">
+    <div class="news-content">
+        <span class="news-number">15</span>
+        <h3 class="news-title">SpaceX确认亚马逊LF-04任务所有卫星成功部署</h3>
+        <p class="news-summary">SpaceX宣布，已确认为亚马逊执行的LF-04发射任务所有卫星均成功部署入轨。低轨卫星互联网赛道竞争持续升温，高频次、高可靠的发射能力正成为各巨头抢占轨道与频谱资源的关键筹码。</p>
+        <div><span class="tag">科技</span></div>
+    </div>
+</article>
+<article class="news-card" data-tag="科技">
+    <img class="news-image" src="../../../images/news_20261220_16.png" alt="北京人形机器人创新中心推出“共生计划”，五年拟投30亿" loading="lazy">
+    <div class="news-content">
+        <span class="news-number">16</span>
+        <h3 class="news-title">北京人形机器人创新中心推出“共生计划”，五年拟投30亿</h3>
+        <p class="news-summary">北京人形机器人创新中心发布“共生计划”，计划五年内投入30亿元生态资源，联合产业链上下游共建开发生态。此举旨在加速人形机器人从样机走向量产应用，降低中小企业的研发与落地门槛。</p>
+        <div><span class="tag">科技</span></div>
+    </div>
+</article>
+<article class="news-card" data-tag="国内">
+    <img class="news-image" src="../../../images/news_20261220_17.png" alt="国产大飞机C919新开沪澳航线，澳门首条定期航线开通" loading="lazy">
+    <div class="news-content">
+        <span class="news-number">17</span>
+        <h3 class="news-title">国产大飞机C919新开沪澳航线，澳门首条定期航线开通</h3>
+        <p class="news-summary">国产大飞机C919新开上海至澳门航线，首航由全球首架空地互联版C919执飞，这也是澳门开通的首条C919定期商业航线。国产客机商业运营网络持续拓展，市场认可度与运营成熟度稳步提升。</p>
+        <div><span class="tag">国内</span></div>
+    </div>
+</article>
+<article class="news-card" data-tag="国内">
+    <img class="news-image" src="../../../images/news_20261220_18.png" alt="南方大暴雪四预警齐发，雨雪进入最强时段" loading="lazy">
+    <div class="news-content">
+        <span class="news-number">18</span>
+        <h3 class="news-title">南方大暴雪四预警齐发，雨雪进入最强时段</h3>
+        <p class="news-summary">南方多地遭遇大范围暴雪天气，气象部门暴雪、寒潮等四预警齐发，雨雪进入最强时段。多地交通、电力等部门启动应急响应，公众被提醒减少不必要出行，注意防寒保暖与出行安全。</p>
+        <div><span class="tag">国内</span></div>
+    </div>
+</article>
+<article class="news-card" data-tag="国内">
+    <img class="news-image" src="../../../images/news_20261220_19.png" alt="考核巡查组索要材料被告知“领导都出门了”，遂宁通报" loading="lazy">
+    <div class="news-content">
+        <span class="news-number">19</span>
+        <h3 class="news-title">考核巡查组索要材料被告知“领导都出门了”，遂宁通报</h3>
+        <p class="news-summary">中央考核巡查组在四川遂宁明查暗访时，索要材料被告知“领导都出门了”，当地已发布通报回应此事。通报强调将严肃整改，坚决整治形式主义、官僚主义问题，推动政风持续向好。</p>
+        <div><span class="tag">国内</span></div>
+    </div>
+</article>
+<article class="news-card" data-tag="国内">
+    <img class="news-image" src="../../../images/news_20261220_20.png" alt="海南自贸港免签“朋友圈”扩容，出入境创历史新高" loading="lazy">
+    <div class="news-content">
+        <span class="news-number">20</span>
+        <h3 class="news-title">海南自贸港免签“朋友圈”扩容，出入境创历史新高</h3>
+        <p class="news-summary">海南自贸港免签政策“朋友圈”持续扩容，带动出入境人员数量创历史新高。免签便利叠加离岛免税等政策红利，为海南建设国际旅游消费中心注入动能，入境旅游与商务往来更加活跃。</p>
+        <div><span class="tag">国内</span></div>
+    </div>
+</article>
+</div>
+        <div class="comments-section">
+            <h2 class="comments-title">💬 评论区</h2>
+            <script src="https://giscus.app/client.js"
+                data-repo="yww001/news-blog" data-repo-id="R_kgDORthBdA"
+                data-category="Announcements" data-category-id="DIC_kwDORthBdM4C5AnK"
+                data-mapping="pathname" data-strict="0" data-reactions-enabled="1"
+                data-emit-metadata="0" data-input-position="top"
+                data-theme="preferred_color_scheme" data-lang="zh-CN"
+                crossorigin="anonymous" async></script>
+        </div>
+        <footer>
+            <p>📰 新闻生成与发布 by <a href="https://github.com/nickmccart/hn" target="_blank">Hermes Agent</a> | 图片生成 by <a href="https://build.nvidia.com/" target="_blank">NVIDIA AI</a></p>
+            <div class="footer-links">
+                <a href="../../../index.html">首页</a> | <a href="../../../about.html">关于</a> | <a href="../../../contact.html">联系</a> | <a href="../../../rss.xml">RSS 订阅</a>
+            </div>
+            <p style="margin-top:10px;font-size:0.9em;">📌 本归档页基于 2026年12月20日 实时新闻数据生成。所有新闻内容仅供参考，请以官方发布为准 · 2026年12月20日</p>
+        </footer>
+    </div>
+    <script>
+        function toggleTheme(){document.body.classList.toggle('dark-mode');localStorage.setItem('theme',document.body.classList.contains('dark-mode')?'dark':'light');}
+        const saved=localStorage.getItem('theme');if(saved==='dark')document.body.classList.add('dark-mode');
+        if(window.matchMedia&&window.matchMedia('(prefers-color-scheme:dark)').matches&&!saved)document.body.classList.add('dark-mode');
+        function searchNews(){const i=document.getElementById('searchInput').value.toLowerCase();document.querySelectorAll('.news-card').forEach(c=>{const t=c.querySelector('.news-title').textContent.toLowerCase(),s=c.querySelector('.news-summary').textContent.toLowerCase(),g=Array.from(c.querySelectorAll('.tag')).map(x=>x.textContent.toLowerCase()).join(' ');(t.includes(i)||s.includes(i)||g.includes(i))?c.classList.remove('hidden'):c.classList.add('hidden');});}
+    </script>
+</body>
+</html>
